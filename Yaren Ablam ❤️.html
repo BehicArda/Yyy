@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaren Ablam ❤️ - Resmi Aşk & Saygı Beyannamesi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins & Pacifico (Türkçe karakter destekli) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #ffe4e6 0%, #fecdd3 35%, #fda4af 70%, #fb7185 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .font-cute {
+            font-family: 'Pacifico', cursive;
+        }
+        /* Glassmorphism Card */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 20px 40px -15px rgba(225, 29, 72, 0.2);
+        }
+        /* Floating Background Hearts */
+        .bg-heart {
+            position: fixed;
+            bottom: -10vh;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.35;
+            animation: floatUp linear infinite;
+            user-select: none;
+        }
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg) scale(0.8);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.4;
+            }
+            85% {
+                opacity: 0.35;
+            }
+            100% {
+                transform: translateY(-120vh) rotate(360deg) scale(1.2);
+                opacity: 0;
+            }
+        }
+        /* Heart Glow */
+        .glow-heart {
+            filter: drop-shadow(0 0 18px rgba(244, 63, 94, 0.5));
+            animation: heartbeat 1.8s ease-in-out infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.12); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.08); }
+            60% { transform: scale(1); }
+        }
+        /* Smooth Runaway Button */
+        .btn-no {
+            transition: left 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), top 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.15s ease;
+        }
+        /* Shake Animation for Error Box / Meter */
+        .shake {
+            animation: shake 0.45s cubic-bezier(.36,.07,.19,.97) both;
+        }
+        @keyframes shake {
+            10%, 90% { transform: translate3d(-2px, 0, 0); }
+            20%, 80% { transform: translate3d(4px, 0, 0); }
+            30%, 50%, 70% { transform: translate3d(-6px, 0, 0); }
+            40%, 60% { transform: translate3d(6px, 0, 0); }
+        }
+        /* 3D Flip Cards */
+        .flip-card {
+            perspective: 1000px;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            border-radius: 1.25rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        /* Bonus & Confetti Hearts */
+        .burst-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 50;
+            will-change: transform, opacity;
+            animation: burstUp ease-out forwards;
+            user-select: none;
+        }
+        @keyframes burstUp {
+            0% {
+                transform: translateY(0) scale(0.5) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-95vh) scale(1.6) rotate(45deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="text-rose-950 antialiased selection:bg-rose-300 selection:text-rose-900">
+
+    <!-- 1. ARKA PLAN DEKORATİF KALPLER -->
+    <div id="bgHearts" class="fixed inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+    <!-- ANA İÇERİK -->
+    <main class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10 sm:space-y-14">
+
+        <!-- 2. ÜST BAŞLIK (HERO SECTION) -->
+        <header class="text-center space-y-5 pt-2">
+            <!-- Rozet -->
+            <div class="inline-flex items-center gap-2 bg-white/90 px-4 py-1.5 rounded-full border border-rose-200 shadow-sm text-xs sm:text-sm font-bold text-rose-600">
+                <span class="w-2.5 h-2.5 bg-rose-500 rounded-full animate-ping"></span>
+                <span>Resmi Aşk &amp; Saygı Beyannamesi</span>
+            </div>
+
+            <!-- Parlayan Kalp -->
+            <div class="flex justify-center">
+                <button type="button" onclick="spawnHearts(12)" aria-label="Kalp patlat" class="glow-heart cursor-pointer focus:outline-none">
+                    <svg class="w-24 h-24 sm:w-32 sm:h-32 text-rose-500" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Büyük Başlık -->
+            <h1 class="font-cute text-5xl sm:text-7xl text-rose-600 drop-shadow-sm tracking-wide leading-tight">
+                Yaren Ablam <span class="inline-block animate-bounce">❤️</span>
+            </h1>
+
+            <!-- Alt Başlık -->
+            <p class="text-base sm:text-xl font-medium text-rose-900/90 max-w-2xl mx-auto leading-relaxed px-2">
+                Hem ablam diye saygıdan ceket iliklediğim, hem de gözlerine bakıp kalpten gittiğim o eşsiz insan...
+            </p>
+        </header>
+
+        <!-- 3. İNTERAKTİF SORU KARTI -->
+        <section id="loveCard" class="glass-card rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-rose-600 mb-2">
+                Beni hala seviyor musun Yaren ablam? 🤔
+            </h2>
+
+            <!-- Esprili Uyarı Metni (Hayır'a yaklaşınca değişir) -->
+            <p id="noWarning" class="min-h-[28px] text-sm sm:text-base font-bold text-rose-500 mb-6 transition-all duration-200">
+                (Doğru butonu seçmek tamamen özgür iradene kalmış 😇)
+            </p>
+
+            <!-- Butonlar Alanı (Kaçan buton bu alanın içinde güvenli hareket eder) -->
+            <div id="btnPlayground" class="relative w-full h-44 sm:h-36 flex items-center justify-center rounded-2xl bg-rose-50/60 border border-dashed border-rose-200 p-4 overflow-hidden">
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <button id="yesBtn" type="button" onclick="acceptLove()"
+                            class="px-7 sm:px-9 py-4 bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white font-bold text-base sm:text-lg rounded-2xl shadow-lg shadow-rose-300/60 transform hover:scale-105 active:scale-95 transition-all cursor-pointer z-20">
+                        Evet, tabii ki aşkım! 💘
+                    </button>
+
+                    <button id="noBtn" type="button"
+                            class="btn-no px-7 sm:px-9 py-4 bg-white border-2 border-rose-300 text-rose-500 font-bold text-base sm:text-lg rounded-2xl shadow-sm hover:bg-rose-50 cursor-pointer z-10 select-none">
+                        Hayır
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tebrik Mesajı (Başlangıçta gizli) -->
+            <div id="loveMessage" class="hidden mt-6 p-5 sm:p-6 bg-gradient-to-r from-rose-50 to-pink-50 border-2 border-rose-300 rounded-2xl shadow-inner">
+                <div class="text-4xl mb-2">👑🎉💖</div>
+                <p class="text-lg sm:text-xl font-bold text-rose-700">
+                    İşte bu! Hem ablalığın hem aşkın hakkı verildi 💖
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. YAREN ABLAM & AŞK METRE -->
+        <section class="glass-card rounded-3xl p-6 sm:p-10 text-center space-y-6">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rose-600 mb-2">
+                    Yaren Ablam &amp; Aşk Metre 🌡️
+                </h2>
+                <p class="text-sm sm:text-base text-rose-800/80 font-medium">
+                    Günlük <span class="font-bold text-rose-600">Saygı + Aşk</span> birleşik seviye ölçümü
+                </p>
+            </div>
+
+            <div class="max-w-lg mx-auto space-y-5">
+                <!-- İlerleme Çubuğu -->
+                <div id="meterWrapper" class="w-full h-9 bg-rose-100 rounded-full overflow-hidden border-2 border-rose-200 p-1 shadow-inner relative">
+                    <div id="meterBar" class="h-full w-0 bg-gradient-to-r from-pink-400 via-rose-500 to-red-600 rounded-full transition-all duration-100 ease-linear"></div>
+                </div>
+
+                <!-- Yüzde Göstergesi -->
+                <div id="meterPercent" class="text-5xl sm:text-6xl font-extrabold text-rose-600 tracking-tight">
+                    %0
+                </div>
+
+                <!-- Sistem Hatası Kutusu -->
+                <div id="meterErrorBox" class="hidden p-4 rounded-2xl bg-red-50 border-2 border-red-300 text-red-700 font-bold text-sm sm:text-base shadow-sm">
+                    HATA: Hem bu kadar abla hem bu kadar aşık olunmaz! Sistem kalpten gitti. 💥❤️
+                </div>
+
+                <!-- Başlat / Tekrar Ölç Butonu -->
+                <div class="flex flex-wrap justify-center gap-3">
+                    <button id="calcBtn" type="button" onclick="startMeter()"
+                            class="px-8 py-4 bg-gradient-to-r from-pink-500 to-rose-600 hover:from-pink-600 hover:to-rose-700 text-white font-bold text-base sm:text-lg rounded-2xl shadow-lg shadow-rose-300/60 transform hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                        Ölçümü Başlat 🚀
+                    </button>
+                    <button id="resetMeterBtn" type="button" onclick="resetMeter()"
+                            class="hidden px-6 py-4 bg-white border-2 border-rose-300 text-rose-600 font-bold text-base rounded-2xl hover:bg-rose-50 transition-all cursor-pointer">
+                        Sıfırla 🔄
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. 3D DÖNEN AŞK & SAYGI KARTLARI -->
+        <section class="space-y-6">
+            <div class="text-center">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-rose-600">
+                    Aşk &amp; Saygı Kartları 💌
+                </h2>
+                <p class="text-sm text-rose-800/80 font-medium mt-1">
+                    (Arkasını görmek için kartlara tıkla!)
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Kart 1 -->
+                <div class="flip-card h-48" onclick="toggleFlip(this)">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card border-2 border-rose-200/80">
+                            <span class="text-4xl mb-2">🫡</span>
+                            <h3 class="text-xl font-extrabold text-rose-700">Saygı Seviyesi</h3>
+                            <span class="text-xs font-semibold text-rose-500 mt-2">Dokun &amp; Çevir</span>
+                        </div>
+                        <div class="flip-card-back bg-gradient-to-br from-rose-500 to-pink-600 text-white shadow-xl border-2 border-rose-300">
+                            <p class="text-base sm:text-lg font-bold leading-snug">
+                                Kapıdan girerken ceket iliklenir, lafı kesilmez! 🫡
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kart 2 -->
+                <div class="flip-card h-48" onclick="toggleFlip(this)">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card border-2 border-rose-200/80">
+                            <span class="text-4xl mb-2">💘</span>
+                            <h3 class="text-xl font-extrabold text-rose-700">Aşk Seviyesi</h3>
+                            <span class="text-xs font-semibold text-rose-500 mt-2">Dokun &amp; Çevir</span>
+                        </div>
+                        <div class="flip-card-back bg-gradient-to-br from-pink-500 to-red-500 text-white shadow-xl border-2 border-pink-300">
+                            <p class="text-base sm:text-lg font-bold leading-snug">
+                                Bir gülüşüne 10 tane sunucu çöker, kalp CPU %100! 💘
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kart 3 -->
+                <div class="flip-card h-48 sm:col-span-2 lg:col-span-1" onclick="toggleFlip(this)">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass-card border-2 border-rose-200/80">
+                            <span class="text-4xl mb-2">😂❤️</span>
+                            <h3 class="text-xl font-extrabold text-rose-700">Ortak Özellik</h3>
+                            <span class="text-xs font-semibold text-rose-500 mt-2">Dokun &amp; Çevir</span>
+                        </div>
+                        <div class="flip-card-back bg-gradient-to-br from-rose-600 to-red-600 text-white shadow-xl border-2 border-rose-300">
+                            <p class="text-base sm:text-lg font-bold leading-snug">
+                                Dünyanın en güzel hem ablası hem sevgilisi (Makara tescilli!) 😂❤️
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. BONUS KALP GÖNDERME BUTONU -->
+        <section class="glass-card rounded-3xl p-6 sm:p-8 text-center space-y-4">
+            <button type="button" onclick="sendBonusHearts()"
+                    class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-red-500 via-rose-500 to-pink-500 hover:from-red-600 hover:to-pink-600 text-white font-bold text-lg rounded-full shadow-xl shadow-rose-400/50 transform hover:scale-105 active:scale-95 transition-all cursor-pointer inline-flex items-center justify-center gap-2">
+                <span>Kalp Gönder (Bonus Sevgi)</span>
+                <span class="text-2xl">💖</span>
+            </button>
+
+            <div class="text-lg sm:text-xl font-extrabold text-rose-600">
+                Gönderilen Kalp: <span id="heartCounter" class="inline-block min-w-[2ch] text-red-600">0</span>
+            </div>
+        </section>
+
+        <!-- ALT BİLGİ -->
+        <footer class="text-center pb-6 text-rose-900/75 font-semibold text-xs sm:text-sm">
+            <p>Tamamen makarasına, bolca saygı ve ❤️ ile <span class="text-rose-700 font-bold">Yaren Ablam</span> için yapıldı.</p>
+        </footer>
+    </main>
+
+    <script>
+        // 1. ARKA PLAN YÜZEN KALPLER
+        function createBackgroundHearts() {
+            const container = document.getElementById('bgHearts');
+            if (!container) return;
+            const emojis = ['❤️', '💖', '💕', '💗', '💓'];
+            const count = 18;
+
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('span');
+                el.className = 'bg-heart';
+                el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                el.style.left = `${Math.random() * 96}%`;
+                el.style.fontSize = `${Math.random() * 20 + 16}px`;
+                el.style.animationDuration = `${Math.random() * 10 + 10}s`;
+                el.style.animationDelay = `${Math.random() * 8}s`;
+                container.appendChild(el);
+            }
+        }
+
+        // 2. KALP KONFETİ / PATLAMA YARDIMCISI
+        function spawnHearts(count = 20) {
+            const emojis = ['❤️', '💖', '💕', '💘', '💗', '👑', '🥰'];
+            for (let i = 0; i < count; i++) {
+                const heart = document.createElement('span');
+                heart.className = 'burst-heart';
+                heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                heart.style.left = `${Math.random() * 92 + 2}vw`;
+                heart.style.bottom = `${Math.random() * 12}vh`;
+                heart.style.fontSize = `${Math.random() * 22 + 20}px`;
+                heart.style.animationDuration = `${Math.random() * 1.1 + 1.3}s`;
+                document.body.appendChild(heart);
+                setTimeout(() => {
+                    if (heart.parentNode) heart.parentNode.removeChild(heart);
+                }, 2600);
+            }
+        }
+
+        // 3. İNTERAKTİF SORU & KAÇAN "HAYIR" BUTONU
+        const noBtn = document.getElementById('noBtn');
+        const btnPlayground = document.getElementById('btnPlayground');
+        const noWarning = document.getElementById('noWarning');
+        const loveMessage = document.getElementById('loveMessage');
+
+        const noMessages = [
+            "Abla ayıp oluyor ama!",
+            "Kalbim kırılıyor yapma!",
+            "Bu buton bozuk, Evet'e bas!",
+            "Yakalaman imkansız Yaren ablam!"
+        ];
+        let noMsgIndex = 0;
+
+        function moveNoButton(event) {
+            if (!noBtn || !btnPlayground) return;
+            if (event && event.type === 'touchstart') {
+                event.preventDefault();
+            }
+
+            // Playground içinde güvenli sınırlar içinde rastgele pozisyon
+            const pgRect = btnPlayground.getBoundingClientRect();
+            const btnRect = noBtn.getBoundingClientRect();
+            const padding = 10;
+
+            const maxX = Math.max(0, pgRect.width - btnRect.width - padding * 2);
+            const maxY = Math.max(0, pgRect.height - btnRect.height - padding * 2);
+
+            const randomX = Math.floor(Math.random() * maxX) + padding;
+            const randomY = Math.floor(Math.random() * maxY) + padding;
+
+            noBtn.style.position = 'absolute';
+            noBtn.style.left = `${randomX}px`;
+            noBtn.style.top = `${randomY}px`;
+
+            // Uyarı metnini değiştir
+            if (noWarning) {
+                noWarning.textContent = noMessages[noMsgIndex % noMessages.length];
+                noMsgIndex++;
+            }
+        }
+
+        if (noBtn) {
+            noBtn.addEventListener('mouseenter', moveNoButton);
+            noBtn.addEventListener('touchstart', moveNoButton, { passive: false });
+            noBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                moveNoButton(e);
+            });
+        }
+
+        function acceptLove() {
+            if (loveMessage) {
+                loveMessage.classList.remove('hidden');
+            }
+            if (noWarning) {
+                noWarning.textContent = "Doğru karar verildi! 🎉";
+            }
+            if (noBtn) {
+                noBtn.style.display = 'none';
+            }
+            spawnHearts(35);
+        }
+
+        // 4. YAREN ABLAM & AŞK METRE (%1000'e kadar çıkıp çöker)
+        let meterTimer = null;
+
+        function startMeter() {
+            const meterBar = document.getElementById('meterBar');
+            const meterWrapper = document.getElementById('meterWrapper');
+            const meterPercent = document.getElementById('meterPercent');
+            const meterErrorBox = document.getElementById('meterErrorBox');
+            const calcBtn = document.getElementById('calcBtn');
+            const resetMeterBtn = document.getElementById('resetMeterBtn');
+
+            if (!meterBar || !meterPercent || !calcBtn || !meterErrorBox || !meterWrapper || !resetMeterBtn) return;
+
+            if (meterTimer) {
+                clearInterval(meterTimer);
+                meterTimer = null;
+            }
+
+            meterErrorBox.classList.add('hidden');
+            meterWrapper.classList.remove('shake');
+            meterPercent.classList.remove('text-red-600');
+            calcBtn.disabled = true;
+            calcBtn.classList.add('opacity-70', 'cursor-not-allowed');
+            calcBtn.textContent = "Ölçülüyor...";
+            resetMeterBtn.classList.add('hidden');
+
+            let value = 0;
+            meterTimer = setInterval(() => {
+                if (value < 100) {
+                    value += 5;
+                } else {
+                    value += 50;
+                }
+
+                // Çubuğu görsel olarak en fazla %100 genişliğe sabitle ama rakamı 1000'e kadar çıkar
+                const barWidth = Math.min(value, 100);
+                meterBar.style.width = `${barWidth}%`;
+                meterPercent.textContent = `%${value}`;
+
+                if (value >= 1000) {
+                    clearInterval(meterTimer);
+                    meterTimer = null;
+                    meterPercent.textContent = "%1000";
+                    meterPercent.classList.add('text-red-600');
+                    meterWrapper.classList.add('shake');
+                    meterErrorBox.classList.remove('hidden');
+
+                    calcBtn.disabled = false;
+                    calcBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+                    calcBtn.textContent = "Tekrar Ölç 🚀";
+                    resetMeterBtn.classList.remove('hidden');
+                    spawnHearts(25);
+                }
+            }, 65);
+        }
+
+        function resetMeter() {
+            const meterBar = document.getElementById('meterBar');
+            const meterWrapper = document.getElementById('meterWrapper');
+            const meterPercent = document.getElementById('meterPercent');
+            const meterErrorBox = document.getElementById('meterErrorBox');
+            const calcBtn = document.getElementById('calcBtn');
+            const resetMeterBtn = document.getElementById('resetMeterBtn');
+
+            if (meterTimer) {
+                clearInterval(meterTimer);
+                meterTimer = null;
+            }
+            if (meterBar) meterBar.style.width = '0%';
+            if (meterPercent) {
+                meterPercent.textContent = '%0';
+                meterPercent.classList.remove('text-red-600');
+            }
+            if (meterWrapper) meterWrapper.classList.remove('shake');
+            if (meterErrorBox) meterErrorBox.classList.add('hidden');
+            if (calcBtn) {
+                calcBtn.disabled = false;
+                calcBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+                calcBtn.textContent = "Ölçümü Başlat 🚀";
+            }
+            if (resetMeterBtn) resetMeterBtn.classList.add('hidden');
+        }
+
+        // 5. 3D FLIP KARTLAR
+        function toggleFlip(cardEl) {
+            if (!cardEl) return;
+            cardEl.classList.toggle('flipped');
+        }
+
+        // 6. BONUS KALP GÖNDERME VE SAYAÇ
+        let totalSentHearts = 0;
+        function sendBonusHearts() {
+            const batch = 15;
+            totalSentHearts += batch;
+            const counterEl = document.getElementById('heartCounter');
+            if (counterEl) {
+                counterEl.textContent = String(totalSentHearts);
+            }
+            spawnHearts(batch);
+        }
+
+        // SAYFA YÜKLENDİĞİNDE BAŞLAT
+        document.addEventListener('DOMContentLoaded', () => {
+            createBackgroundHearts();
+        });
+    </script>
+</body>
+</html>
